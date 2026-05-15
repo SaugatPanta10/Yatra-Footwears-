@@ -1,0 +1,486 @@
+/* 
+   from home page ...........
+   */
+:root {
+  /*  taken from home page ,Color scheme variables for easy theming */
+  --dark-bg: #121212;       /* Main background color */
+  --darker-bg: #0a0a0a;     /* Darker elements background */
+  --card-bg: #1e1e1e;       /* Card background color */
+  --text-light: #e0e0e0;    /* Light text color */
+  --text-gold: #d4af37;     /* Gold accent for highlights */
+  --accent-color: #3a3a3a;  /* Secondary accent color */
+  --hover-gold: #f8d45c;    /* Brighter gold for hover states */
+}
+
+/* Basic reset styles for all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Base body styles */
+body {
+  background-color: var(--dark-bg);
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* 
+   VIDEO BACKGROUND
+    */
+.video-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;  /*  remains  behind content */
+  overflow: hidden;
+}
+
+#bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /*  it Covers  entire viewport */
+  opacity: 0.3;       /*  it makaes Semi-transparent */
+}
+
+/*
+   HEADER STYLES for main header 
+   */
+.main-header {
+  padding: 2rem 0;
+  position: relative;
+}
+
+/* 
+   NAVIGATION BAR
+   */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(10, 10, 10, 0.8);  /* Semi-transparent navbar */
+  border-radius: 0 0 15px 15px;             /* Rounded bottom corners */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Subtle shadow */
+}
+
+/* Logo styling */
+.logo img {
+  height: 80px;
+  width: 80px;
+  filter: brightness(0) invert(0.8);  /* Color adjustment */
+  transition: transform 0.3s ease;    /* Smooth hover effect */
+}
+
+.logo img:hover {
+  transform: scale(1.1);  /* Grow slightly on hover */
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;  /* Space between links */
+}
+
+.nav-links a {
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;      /* For underline effect */
+  transition: color 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+  color: var(--hover-gold);
+}
+
+/* Animated underline for nav links */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;                          /* Hidden by default */
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--hover-gold);
+  transition: width 0.3s ease;       /* Animation effect */
+}
+
+.nav-links a:hover::after {
+  width: 100%;                       /* Show on hover */
+}
+
+/* Cart icon styling */
+.cart-icon {
+  color: var(--text-light);
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.cart-icon:hover {
+  color: var(--hover-gold);
+}
+
+/* ======================================
+   SEARCH BAR
+   ====================================== */
+.search-bar {
+  display: flex;
+  align-items: center;
+  margin-left: 2rem;
+}
+
+.search-bar input {
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  border: 1px solid var(--accent-color);
+  background-color: var(--darker-bg);
+  color: var(--text-light);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: var(--hover-gold);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);  /* Glow effect */
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  color: var(--text-light);
+  cursor: pointer;
+  margin-left: -2rem;     /* Position inside input */
+  transition: color 0.3s ease;
+}
+
+.search-bar button:hover {
+  color: var(--hover-gold);
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #121212;
+  color: #e0e0e0;
+  padding: 3rem 2rem 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact,
+.footer-download {
+  flex: 1 1 220px;
+}
+
+.footer-brand h2 {
+  color: gold;
+  margin-bottom: 0.5rem;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  color:gold;
+  margin-bottom: 1rem;
+}
+
+.social-media a {
+  margin-right: 10px;
+  font-size: 1.3rem;
+  color: #e0e0e0;
+  transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+  color: gold;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-download h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: gold;
+}
+
+.footer-links ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: gold;
+}
+
+.footer-contact i {
+  margin-right: 0.5rem;
+  color: gold;
+}
+
+.footer-download .app-button {
+  display: inline-block;
+  margin: 0.5rem 0;
+  background: #333;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.footer-download .app-button:hover {
+  background: gold;
+  color: #000;
+}
+
+.footer-download .app-button i {
+  margin-right: 8px;
+  font-size: 1rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #333;
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/* 
+   RESEARCH PAGE SPECIFIC STYLES
+  */
+
+/* Main container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;    /* Center content */
+  padding: 2rem;
+}
+
+/* 
+   HERO SECTION for text
+    */
+.hero-text {
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero-text h2 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  color: var(--text-light);
+}
+
+/* Different color for the last heading */
+.hero-text h2:last-child {
+  color: var(--text-gold);
+}
+
+.hero-text p {
+  font-size: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--text-light);
+  opacity: 0.9;
+}
+
+/* 
+   SECTION TITLES
+    */
+.container h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+  color: var(--text-light);
+}
+
+/* Decorative underline for headings */
+.container h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: var(--text-gold);
+  margin: 1rem auto;
+}
+
+/* 
+
+   REFERENCE CARDS
+  To showcase information */
+.reference-card {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  transform: scale(1); /* Initial scale */
+}
+
+.reference-card:hover {
+  transform: translateY(-5px);  /* Lift effect on hover */
+}
+
+/* Card header */
+.reference-header {
+  background-color: var(--darker-bg);
+  padding: 1.5rem;
+  border-bottom: 2px solid var(--accent-color);
+}
+
+/* Card content */
+.reference-content {
+  padding: 1.5rem;
+}
+
+/* 
+   FEATURE LIST
+    */
+.feature-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.feature-list li {
+  padding: 0.5rem 0;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);  /* Subtle divider */
+}
+
+.feature-list li:last-child {
+  border-bottom: none;  /* Remove border from last item */
+}
+
+.feature-name {
+  font-weight: bold;
+  color: var(--text-gold);
+  margin-right: 0.5rem;
+}
+
+/* 
+   IMAGES
+*/
+.reference-image {
+  width: 100%;
+  height: 300px;
+  background-color: #333;  /* Default background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-light);
+  font-style: italic;
+  overflow: hidden;
+}
+
+.reference-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;  /* Zoom effect */
+}
+
+.reference-card:hover .reference-image img {
+  transform: scale(1.05);  /* Zoom in slightly on hover */
+}
+
+/* 
+   SUMMARY SECTION
+  */
+.summary-section {
+  background-color: var(--card-bg);
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
+
+/* 
+   UNIQUE FEATURES GRID
+    */
+.unique-features {
+  display: grid;
+  /* Responsive grid with auto-fit columns */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.unique-feature-card {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  border-left: 4px solid var(--text-gold);  /* Left accent border */
+  transition: transform 0.3s ease;
+}
+
+.unique-feature-card:hover {
+  transform: translateY(-5px);  /* Lift effect on hover */
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-gold);
+}
+
+/* 
+   TABLE STYLES
+    */
+.inspiration-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.inspiration-table th,
+.inspiration-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--accent-color);
+}
+
+.inspiration-table th {
+  background-color: var(--darker-bg);
+  color: var(--text-gold);
+}
+
+.inspiration-table tr:hover {
+  background-color: rgba(255, 255, 255, 0.05);  /* Subtle hover effect */
+}

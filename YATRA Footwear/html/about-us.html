@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - YATRA</title>
+    <link rel="stylesheet" href="/YATRA Footwear/css/about-us.css" />
+    <link rel="stylesheet" href="/YATRA Footwear/css/cart.css" />
+  </head>
+  <body>
+    <!-- Header Section -->
+    <div class="video-background">
+      <video autoplay muted loop id="bg-video">
+        <source
+          src="/YATRA Footwear/videos/background-video-2.mp4"
+          type="video/mp4"
+        />
+      </video>
+    </div>
+    <header class="main-header">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="/YATRA Footwear/html/home.html">
+            <img
+              src="/YATRA Footwear/images/logo.png"
+              alt="YATRA Logo"
+              class="logo-img"
+            />
+          </a>
+        </div>
+        <!--Nav bar links holder-->
+        <div class="nav-container">
+          <ul class="nav-links">
+            <li><a href="/YATRA Footwear/html/home.html">Home</a></li>
+            <li><a href="/YATRA Footwear/html/product.html">Products</a></li>
+            <li><a href="/YATRA Footwear/html/blog.html">Blog</a></li>
+            <li><a href="/YATRA Footwear/html/research.html">Research</a></li>
+            <li><a href="/YATRA Footwear/html/about-us.html">About Us</a></li>
+            <li>
+              <a href="#" class="cart-icon" id="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+              </a>
+            </li>
+          </ul>
+          <div class="search-bar">
+            <input
+              type="text"
+              id="searchbar"
+              placeholder="Search footwear..."
+            />
+            <button type="submit"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </nav>
+
+      <div class="hero-text">
+        <h2>Welcome To</h2>
+        <h2>YATRA</h2>
+        <p>
+          Every journey begins with the right step. Move with purpose. Move with
+          YATRA.
+        </p>
+      </div>
+    </header>
+    <!-- Our Motive and Story Section -->
+    <div class="our-section-wrapper">
+      <div class="our-section" id="our-story">
+        <h2>Our Journey</h2>
+        <p>
+          (The Story of YATRA) <br />
+
+          OUR JOURNEY At YATRA, we believe every journey begins with the right
+          steps We're a small team of real people who love travel, style, and
+          great design. Tired of not finding quality international shoes in one
+          place, we decided to bring them to you — the ones that feel good and
+          look even better. YATRA means “journey” in Sanskrit. And that's what
+          this is — a shared journey. Thanks for walking with us.
+        </p>
+      </div>
+      <div class="our-section" id="our-motive">
+        <h2>Our Motive</h2>
+        <p>
+          (Why We Exist?) <br />
+          We're here so you can walk the world in shoes that mean something.
+          From timeless boots to iconic sneakers, we only bring in what we'd
+          wear ourselves — the real stuff, no knockoffs, no fluff. Just
+          legendary footwear that helps you show up, stand out, and keep moving.
+        </p>
+      </div>
+    </div>
+    <!-- Team Info Section -->
+    <section id="team">
+      <h1>Meet Our Team</h1>
+      <div class="team-container">
+        <div class="team-member">
+          <a href="/YATRA Footwear/html/diwang.html" target="_blank">
+            <img src="/YATRA Footwear/images/diwang.jpg" alt="Diwang Rai" />
+          </a>
+          <h2>Diwang Rai</h2>
+          <p><strong>Web Developer</strong></p>
+        </div>
+
+        <div class="team-member">
+          <a href="/YATRA Footwear/html/saugat.html" target="_blank">
+            <img src="/YATRA Footwear/images/saugat.jpg" alt="Saugat Panta" />
+          </a>
+          <h2>Saugat Panta</h2>
+          <p><strong>Web Developer</strong></p>
+        </div>
+
+        <div class="team-member">
+          <a href="/YATRA Footwear/html/bibek.html" target="_blank">
+            <img src="/YATRA Footwear/images/bibek.jpg" alt="Bibek Magar" />
+          </a>
+          <h2>Bibek Magar</h2>
+          <p><strong>Web Developer</strong></p>
+        </div>
+
+        <div class="team-member">
+          <a href="/YATRA Footwear/html/ashray.html" target="_blank">
+            <img src="/YATRA Footwear/images/ashray.jpg" alt="Ashray Bastola" />
+          </a>
+          <h2>Ashray Bastola</h2>
+          <p><strong>Web Developer</strong></p>
+        </div>
+
+        <div class="team-member">
+          <a href="/YATRA Footwear/html/bishwas.html" target="_blank">
+            <img
+              src="/YATRA Footwear/images/bishwas.jpg"
+              alt="Bishwas Chaudhary"
+            />
+          </a>
+          <h2>Bishwas Chaudhary</h2>
+          <p><strong>Web Developer</strong></p>
+        </div>
+      </div>
+    </section>
+    <!-- Feedback Form Section -->
+    <section id="form">
+      <h2>Feedback & Suggestions</h2>
+      <form id="form-form" onsubmit="return validateform()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" />
+
+        <label for="contact">Contact Number:</label>
+        <input
+          type="number"
+          id="contact"
+          name="contact"
+          placeholder="Your Contact Number"
+        />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" />
+
+        <label for="feedback">Feedback:</label>
+        <input
+          type="text"
+          id="feedback"
+          name="feedback"
+          placeholder="Your Feedback"
+        />
+
+        <input type="submit" value="Submit" />
+      </form>
+    </section>
+
+    <!-- Footer Section Of YATRA Footwears -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Column 1: Brand & Slogan-->
+        <div class="footer-brand">
+          <h2>YATRA Footwear</h2>
+          <p>Your Journey Begins With The Perfect Pair!</p>
+          <!--Social Media Links-->
+          <div class="social-media">
+            <a href="https://www.facebook.com/share/1Bnw7Fnxnh/" target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://x.com/YATRA_Footwear?t=_8ndWlXEH4LNEPWIHTTFjA&s=08"
+              target="_blank"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/yatra__footwear?igsh=MXJuNWlsbm91czFt"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links For Web Pages-->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="/YATRA Footwear/html/home.html">Home</a></li>
+            <li><a href="/YATRA Footwear/html/product.html">Products</a></li>
+            <li><a href="/YATRA Footwear/html/about-us.html">About Us</a></li>
+            <li><a href="/YATRA Footwear/html/contact.html">Contact Us</a></li>
+            <li><a href="/YATRA Footwear/html/faq.html">FAQ</a></li>
+            <li>
+              <a href="/YATRA Footwear/html/privacy.html">Privacy & Policy</a>
+            </li>
+            <li>
+              <a href="/YATRA Footwear/html/terms.html">Terms & Conditions</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Details -->
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><i class="fas fa-phone-alt"></i> +977 9812345678</li>
+            <li><i class="fas fa-envelope"></i> support@yatra.com</li>
+            <li>
+              <i class="fas fa-map-marker-alt"></i> Dharan, Sunsari, Nepal
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Download Our App-->
+        <div class="footer-download">
+          <h3>Get Our App</h3>
+          <a
+            href="https://play.google.com/store"
+            target="_blank"
+            class="app-button"
+            ><i class="fab fa-google-play"></i> Play Store</a
+          >
+          <a href="https://apps.apple.com/" target="_blank" class="app-button"
+            ><i class="fab fa-apple"></i> App Store</a
+          >
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="color: gold">
+          &copy; 2025 YATRA Footwear. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- Cart Modal From Home Page -->
+    <div class="cart-modal" id="cart-modal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+          <!-- Cart items will be dynamically added here -->
+          <div class="empty-cart-message">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Total:</span>
+            <span class="total-amount">₹0.00</span>
+          </div>
+          <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Font Awesome CDN -->
+    <script
+      src="https://kit.fontawesome.com/9e0d0d07b4.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/YATRA Footwear/js/about-us.js"></script>
+    <script src="/YATRA Footwear/js/cart.js"></script>
+  </body>
+</html>

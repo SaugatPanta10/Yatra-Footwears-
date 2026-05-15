@@ -1,0 +1,109 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <!-- FAQ page-->
+    <title>YATRA FAQs</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            color: #ddd;
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+        }
+        .faq-header {
+            text-align: center;
+            color: #d4af37;
+            margin-bottom: 30px;
+        }
+        .faq-item {
+            background: #111;
+            margin-bottom: 10px;
+            border-left: 3px solid #d4af37;
+        }
+        .faq-question {
+            padding: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            position: relative;
+        }
+        .faq-question:after {
+            content: '+';
+            position: absolute;
+            right: 15px;
+            color: #d4af37;
+        }
+        .faq-answer {
+            padding: 0 15px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 15px 15px;
+        }
+        .faq-item.active .faq-question:after {
+            content: '-';
+        }
+        .back-home {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #d4af37;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="faq-header">FREQUENTLY ASKED QUESTIONS</h1>
+    
+    <div class="faq-item">
+        <div class="faq-question">How long does shipping take?</div>
+        <div class="faq-answer">
+            <p>Standard shipping takes 3-5 business days. Express shipping is available for faster delivery (1-2 business days).</p>
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">What's your return policy?</div>
+        <div class="faq-answer">
+            <p>You may return unworn items within 7 days for a full refund. Sale items are final sale.</p>
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">Do you ship internationally?</div>
+        <div class="faq-answer">
+            <p>No! We are extremely sorry to say you this that we are not yet able to ship internationally.</p>
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">How do I track my order?</div>
+        <div class="faq-answer">
+            <p>You'll receive a tracking number via email once your order ships. Click the link in your email or visit our tracking page.</p>
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">What payment methods do you accept?</div>
+        <div class="faq-answer">
+            <p>We accept Esewa, PhonePay, Khalti, MobileBanking and Cash</p>
+        </div>
+    </div>
+    
+    <a href="/YATRA Footwear/html/home.html" class="back-home">← Back to YATRA Homepage</a>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
